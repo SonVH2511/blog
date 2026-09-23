@@ -71,9 +71,9 @@ Tuy nhiên sẽ mất công viết thêm đoạn xác định các block vì ch�
 
 ![alt text](blog3/image-11.png)
 
-### Pattern trọc
+### Pattern khuyết
 
-Cái pattern này thiểu năng vcl, chả có cgi. Thực ra deobf cũng dễ nhưng vì chương trình mình thấy chả bao h chạy vào nên thôi cũng không code thêm `handler` cho pattern này. Nêu ý tưởng thôi ai làm thì làm.
+Cái pattern này thiểu năng vcl, chả có cgi. Thực ra deobf cũng dễ nhưng vì chương trình mình thấy chả bao h chạy vào nên thôi cũng không code thêm `handler` cho pattern này. Nêu ý tưởng thôi ai làm thì làm :V
 
 ![alt text](blog3/image-12.png)
 
