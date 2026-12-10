@@ -107,12 +107,12 @@ tất nhiên, con này mình mới phát triển được 2 tuần nên vẫn c�
 
 - Xử lý Crypto kém
 - Chưa có sanbox, đang phân tích tĩnh 100% -> tốn token vl, unpack themida mất tận 10p
+- Chưa có module quản lý tool/lib. sau cập nhật hay update tool lại tốn công
 - ...
 
 ### Tổng kết
 
 Òm, dù sao cũng chỉ là 1 blog chia sẻ về con harness ngẫu hứng mà dựng lên thôi, đọc giải trí tí đừng quá nặng nề với vài sai sót trong câu từ. Nếu ae có hứng thú thì đây là src:
-
 
 
 Hi vọng bài viết này giúp ích gì đó cho mn :v.
