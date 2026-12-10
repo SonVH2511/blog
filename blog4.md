@@ -1,4 +1,4 @@
-### 10/12/2026
+## 10/12/2026
 
 Blog thứ 4 rồi hehe. 
 
@@ -10,14 +10,13 @@ Dù hứng chịu những ảnh hưởng tiêu cực từ làn sóng AI, tình y
 
 Tìm idea để viết blog mà giờ AI lọ hết tech, đành làm blog mod harness vậy :v dù sao vẫn là sharing.
 
-### REartex
+## REartex
 
 Cái tên này được ghép từ REA + artex, mình muốn đính chính 1 điều rằng, REA là thứ rác rưởi vô dụng, là sản phẩm truyền thông overatted được mấy con vợ nontech óc buồi tung hô. Trang bị 1 tỉ thứ mà thua con AI cầm mỗi objdump. Tuy vậy nó cũng cho mình idea để làm ra REartex. 
 
 Òm, artex là gì chắc ai cũng biết rồi. nhưng bản gốc chỉ phục vụ cho công việc pentest/redteam, và mình khá ấn tượng với giao diện và cách nó định hình quy trình, hướng tư duy cho agent nên mod lại để phục vụ cho công việc hiện tại.
 
 ![alt text](blog4/image-1.png)
-
 
 Tất nhiên mình cũng dùng agent để reverse từ lâu rồi, dần dần xây dựng bộ skill để AI làm đúng quy trình và viết report chuẩn chỉ. Nhưng vài tháng gần đây có chút bất tiện, các bên anthropic hay openAI để chống distill từ các a china nên đã loại bỏ thinking output, thành ra mình chỉ thấy mỗi đống lệnh chúng chạy khi đang làm. Thành ra là khó follow hơn, nhận mỗi kết quả thì cũng không kiểm soát được chất lượng trong quá trình làm, tốn token làm lại nếu không làm đúng ý. Cứ cần gì lại hỏi thì bất tiện...
 
@@ -29,11 +28,11 @@ Và mình thấy artex giải quyết được phần lớn những vấn đề 
 
 Một điều cần xác định trước, để công việc hiệu quả thì cũng không cần làm tới mức này, chủ yếu là do chán nên vọc vạch nghịch ngợm, cốt lõi là thêm niềm vui cho công việc như ngồi ngắm flow thay vì chỉ `/goal` và đợi :))
 
-### From artex to REartex
+## From artex to REartex
 
 :D về cơ bản là đập đi xây lại, còn mỗi cái template với cái tên là giống thôi.
 
-#### Bổ sung tính năng
+### Bổ sung tính năng
 
 Lúc mới kéo `artex` về mình chủ yếu là nghiên cứu cách thức hoạt động rồi tìm cách thay skill với prompt. Làm một lúc mới thấy bản gốc xoay quanh URL, request, proxy... 
 
@@ -41,7 +40,7 @@ còn với RE thì target là binary và các lớp nó bóc ra, hàm nào gọi
 
 ![alt text](blog4/image-5.png)
 
-#### Exploration Graph
+### Exploration Graph
 
 Như có đề cập ở trên, lúc các hãng ẩn thinking output đi thì chạy agent kiểu cũ cực kỳ khó chịu — màn hình chỉ trôi một đống lệnh mà méo hiểu gì vì cách reverse dump asm + testing của AI rõ ràng không phải phong cách của con người có thể làm. Nhìn đống script chúng gen ra mà chả hình dung được nó đang làm tới đâu hay có đang đâm đầu vào ngõ cụt không.
 
@@ -61,7 +60,7 @@ nên tinh chỉnh là ra bản trông dễ chịu hơn chút sau khi đã tối 
 
 ![alt text](blog4/image-6.png)
 
-#### Multi Harness + MCP Hybrid
+### Multi Harness + MCP Hybrid
 
 Do các model mình sử dụng là gemini trong antigravity. Mà bọn anti này lại không có apikey như các bên khác, chỉ dùng trên platform thôi. Nên khi đấu vào thay cho API key sẽ bị mất luôn phần định nghĩa tool mà REartex vốn tự bơm sẵn cho model nội bộ. 
 
@@ -75,7 +74,7 @@ Khi này mình nảy ra ý tưởng viết 1 bộ MCP để Agent thao tác th�
 
 ![alt text](blog4/image-11.png)
 
-##### Miracle mechanic
+#### Miracle mechanic
 
 Vậy là giải quyết được vấn đề. Nhưng vì sao mình lại chọn cách thêm lớp mcp thay vì dùng trực tiếp API key cho nhanh?
 
@@ -87,13 +86,13 @@ Agent ngoài vẫn đọc được hướng dẫn của REartex. Khác biệt l�
 
 Mình cũng không muốn một câu "đã verify" trong chat của tự biến thành sự thật. Fact phải chỉ về lần chạy hoặc nguồn đã tạo ra nó. Flow đánh dấu `confirmed` thì stage và cạnh phải có bằng chứng tương ứng. Còn tìm được input thì phải thử trên checker và có thêm một input sai để đối chiếu. Khi chuyển phiên, `/brain/handoff` mang theo goal, những gì đang làm và phạm vi các hướng đã thử. Agent mới có chỗ để kiểm tra lại, thay vì tin một đoạn tóm tắt nghe rất chắc chắn.
 
-##### Black magic :))
+#### Black magic :))
 
 Và điểm mấu chốt mình chọn mô hình này cho REartex chính là khả năng tự mindbreak sub-agent của con gehihi này. đhs agent con bị cyber flag thì agent cha tự prompt khiển agent cho thằng con làm tiếp luôn. Nếu chỉ dùng agent thường để làm thì bị flag là chết thẳng rồi làm gì persistent được như này :))
 
 ![alt text](blog4/image-12.png)
 
-### Độ hiệu quả
+## Độ hiệu quả
 
 Thực ra có ngon hay không thì mình chưa dám kết luận do không đủ khả năng test massive được. Ở đây, sau khi vừa test vừa cập nhật skill, tool, quy trình thì mình thấy với gemini mà hiệu quả khá cao, đấm đủ thể loại tricky decoy, algo, unpack themida...Reverse đủ thể loại không bị ảnh hưởng, chỉ mỗi tội là động vào crypto nặng 1 tí là lại gà, cái này khả năng do model, hoặc mình chưa cho đủ tool, hay skill lởm nên việc xử lý còn loằng ngoằng.
 
@@ -101,7 +100,7 @@ Thực ra có ngon hay không thì mình chưa dám kết luận do không đủ
 
 Ctf với tốc độ clear flareon rơi vào khoảng 1 tiếng rưỡi, nhanh ngang hồi mình cầm astra lúc đó. Test các chall rác rác, anti AI cũng ngon ơ, malware cho phân tích từ meo meo cỏ đến mấy con obf nặng cũng được. Tuy vậy, đây mới chỉ là thử nghiệm nhỏ trên gemini, không đánh giá sâu khả năng REartex cung cấp cho agent.
 
-### Vấn đề chưa handle được
+## Vấn đề chưa handle được
 
 tất nhiên, con này mình mới phát triển được 2 tuần nên vẫn còn nhiều vấn đề
 
@@ -110,7 +109,7 @@ tất nhiên, con này mình mới phát triển được 2 tuần nên vẫn c�
 - Chưa có module quản lý tool/lib. sau cập nhật hay update tool lại tốn công
 - ...
 
-### Tổng kết
+## Tổng kết
 
 Òm, dù sao cũng chỉ là 1 blog chia sẻ về con harness ngẫu hứng mà dựng lên thôi, đọc giải trí tí đừng quá nặng nề với vài sai sót trong câu từ. Nếu ae có hứng thú thì đây là src, hi vọng mn push issues:
 
