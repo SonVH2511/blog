@@ -12,6 +12,8 @@ Tìm idea để viết blog mà giờ AI lọ hết tech, đành làm blog mod h
 
 ## REartex
 
+Ở thời điểm hiện tại, mình thấy dù các model ngon thật nhưng cũng không phải là vạn năng. Vẫn có những thứ khiến nó bị đánh lừa hay không thể giải quyết nhanh được. Mà bản thân mình ngồi ngắm không thì sẽ khó theo kịp context mà AI đang làm. Nên thứ này được xây dựng để chủ yếu phục vụ vấn đề này, nhìn vào flow các kiểu dễ nắm bắt hơn(hoặc đơn giản là đỡ chán hơn)...
+
 Cái tên này được ghép từ REA + artex. À trước tiên, mình sẽ xác nhận 1 điều rằng, REA là thứ rác rưởi vô dụng, là sản phẩm truyền thông overatted được mấy con vợ nontech tung hô. Trang bị 1 tỉ thứ mà thua con AI cầm mỗi objdump + python. Tuy vậy nó cũng cho mình idea tạo môi trường, tooling để làm ra REartex. 
 
 agent + objdump > agent + REA. change my mind
