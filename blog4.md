@@ -121,6 +121,6 @@ https://github.com/SonVH2511/REartex
 
 Hi vọng bài viết này giúp ích gì đó cho mn :v.
 
-Ở trên có chê REA phế, biết đâu con này còn rác hơn REA thì sao :v
+Ở trên có chê REA phế, biết đâu con này còn rác hơn REA thì sao. à thôi dù sao 2 thứ cũng phục vụ những nhu cầu khác nhau :v
 
 <div align="center">Author: SonVH</div>
