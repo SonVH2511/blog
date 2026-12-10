@@ -108,7 +108,7 @@ Ctf với tốc độ clear flareon rơi vào khoảng 1 tiếng rưỡi, nhanh 
 
 tất nhiên, con này mình mới phát triển được 2 tuần nên vẫn còn nhiều vấn đề
 
-- Xử lý Crypto kém
+- Xử lý Crypto kém(mình nghĩ vấn đề nằm ở model)
 - Chưa có sanbox, đang phân tích tĩnh 100% -> tốn token vl, unpack themida mất tận 10p
 - Chưa có module quản lý tool/lib. sau cập nhật hay update tool lại tốn công
 - ...
