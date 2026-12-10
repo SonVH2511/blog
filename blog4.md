@@ -119,4 +119,6 @@ https://github.com/SonVH2511/REartex
 
 Hi vọng bài viết này giúp ích gì đó cho mn :v.
 
+Ở trên có chê REA phế, biết đâu con này còn rác hơn REA thì sao :v
+
 <div align="center">Author: SonVH</div>
