@@ -1,4 +1,4 @@
-# 20/06/2026
+# 20/05/2026
 
 Blog xamlul nhiều quá, làm bài thuần tech đổi gió vậy.
 
@@ -73,7 +73,7 @@ Tuy nhiên sẽ mất công viết thêm đoạn xác định các block vì ch�
 
 ### Pattern khuyết
 
-Cái pattern này thiểu năng vcl, chả có cgi. Thực ra deobf cũng dễ nhưng vì chương trình mình thấy chả bao h chạy vào nên thôi cũng không code thêm `handler` cho pattern này. Nêu ý tưởng thôi ai làm thì làm :V
+Cái pattern này thiểu năng vcl, chả có cgi. Thực ra deobf cũng dễ nhưng vì chương trình mình thấy chả bao h chạy vào nên thôi cũng không code thêm `handler` cho pattern này. Nêu ý tưởng thôi ai làm thì làm.
 
 ![alt text](blog3/image-12.png)
 
