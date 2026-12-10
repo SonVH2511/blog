@@ -12,7 +12,7 @@ Tìm idea để viết blog mà giờ AI lọ hết tech, đành làm blog mod h
 
 ## REartex
 
-Cái tên này được ghép từ REA + artex, mình muốn đính chính 1 điều rằng, REA là thứ rác rưởi vô dụng, là sản phẩm truyền thông overatted được mấy con vợ nontech tung hô. Trang bị 1 tỉ thứ mà thua con AI cầm mỗi objdump + python. Tuy vậy nó cũng cho mình idea để làm ra REartex. 
+Cái tên này được ghép từ REA + artex, mình muốn đính chính 1 điều rằng, REA là thứ rác rưởi vô dụng, là sản phẩm truyền thông overatted được mấy con vợ nontech tung hô. Trang bị 1 tỉ thứ mà thua con AI cầm mỗi objdump + python. Tuy vậy nó cũng cho mình idea tạo môi trường, tooling để làm ra REartex. 
 
 agent + objdump > agent + REA. change my mind
 
