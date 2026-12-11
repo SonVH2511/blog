@@ -80,7 +80,7 @@ Ban đầu mình mở HTTP API rồi cho subagent gọi qua CLI. Chạy được
 
 ![alt text](blog4/image-8.png)
 
-Khi này mình nảy ra ý tưởng viết 1 bộ MCP để Agent thao tác thẳng với chúng theo dạng chứ không cần. Mình mới bọc thêm `reartex-mcp` cùng bộ `doc/OpenAPI` để nó tự biết đường dùng.
+Khi này mình nảy ra ý tưởng viết 1 bộ MCP để Agent thao tác thẳng với chúng chạy đống code Go kia nữa. Thế là bọc thêm `reartex-mcp` cùng bộ `doc/OpenAPI` để nó tự biết đường dùng.
 
 ![alt text](blog4/image-11.png)
 
