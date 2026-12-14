@@ -12,7 +12,7 @@ Tìm idea để viết blog mà giờ AI lọ hết tech, đành làm blog mod h
 
 ## REartex
 
-Trước tiên, mình xin nhấn mạnh một điều rằng harness, plugin, mcp... hay bất cứ thứ gì khác đều chỉ là các nguồn phụ trợ. Chúng làm model hoạt động hiệu quả hơn chứ không làm model thông minh hơn. Nếu ae cầm 1 model china ở đâu đâu rồi đấu vào bộ khung ngon đến mấy mà bản thân nó đọc code còn chẳng ra hồn thì cũng không ăn thua đâu. MODEL NGON VẪN LÀ YẾU TỐ QUAN TRỌNG NHẤT, giờ mà được cầm mythos + cvp thì ai quan tâm harness hiện tại là gì nữa, có python + cli là vô địch r. Vậy nên sau khi cài con reartex này và test không ra kết quả mong muốn thì nên cân nhắc nạp tiền nâng cấp model chứ có thể vấn đề không nằm ở harness :D
+Trước tiên, mình xin nhấn mạnh một điều rằng harness, plugin, mcp... hay bất cứ thứ gì khác đều chỉ là các nguồn phụ trợ. Chúng làm model hoạt động hiệu quả hơn chứ không làm model thông minh hơn. Nếu ae cầm 1 model china ở đâu đâu rồi đấu vào bộ khung ngon đến mấy mà bản thân nó đọc code còn chẳng ra hồn thì có vẻ không ăn thua đâu. MODEL NGON VẪN LÀ YẾU TỐ QUAN TRỌNG NHẤT, giờ mà được cầm mythos + cvp thì ai quan tâm harness hiện tại là gì nữa, có python + cli là vô địch r. Vậy nên sau khi cài con reartex này và test không ra kết quả mong muốn thì nên cân nhắc nạp tiền nâng cấp model chứ có thể vấn đề không nằm ở harness :D
 
 ![alt text](blog4/image-14.png)
 
@@ -28,7 +28,7 @@ agent + objdump > agent + REA. change my mind
 
 ![alt text](blog4/image-1.png)
 
-Tất nhiên mình cũng dùng agent để reverse từ lâu rồi, dần dần xây dựng bộ skill để AI làm đúng quy trình và viết report chuẩn chỉ. Nhưng vài tháng gần đây có chút bất tiện, các bên anthropic hay openAI để chống distill từ các a china nên đã loại bỏ thinking output, thành ra mình chỉ thấy mỗi đống lệnh chúng chạy khi đang làm. Thành ra là khó follow hơn, nhận mỗi kết quả thì cũng không kiểm soát được chất lượng trong quá trình làm, tốn token làm lại nếu không làm đúng ý. Cứ cần gì lại hỏi thì bất tiện...
+Mình thì bắt đầu dùng agent để reverse từ lâu rồi, dần dần xây dựng bộ skill để AI làm đúng quy trình và viết report chuẩn chỉ. Nhưng vài tháng gần đây có chút bất tiện, các bên anthropic hay openAI để chống distill từ các a china nên đã loại bỏ thinking output, thành ra mình chỉ thấy mỗi đống lệnh chúng chạy khi đang làm. Thành ra là khó follow hơn, nhận mỗi kết quả thì cũng không kiểm soát được chất lượng trong quá trình làm, tốn token làm lại nếu không làm đúng ý. Cứ cần gì lại hỏi thì bất tiện...
 
 Chưa kể đến là còn các vấn đề cố hữu như dính Cyber flag, out context, agent ngu đi mỗi khi compact hoặc đổi session, model...
 
@@ -117,6 +117,7 @@ tất nhiên, con này mình mới phát triển được 2 tuần nên vẫn c�
 - Xử lý Crypto kém(mình nghĩ vấn đề nằm ở model)
 - Chưa có sanbox, đang phân tích tĩnh 100% -> tốn token vl, unpack themida mất tận 10p
 - Chưa có module quản lý tool/lib. sau cập nhật hay update tool lại tốn công
+- Đang có sự khác biệt khá đáng kể giữa dùng APIkey và Agent call mcp vì hiện mình đang focus chủ yếu vào làm mở rộng sang mcp nên không cập nhật cho prompt của call api.(mới phát hiện vài vấn đề khá nghiêm trọng khi cho task continue với agent từ apikey :)) có vẻ sẽ cần fix sớm)
 - ...
 
 ## Tổng kết
